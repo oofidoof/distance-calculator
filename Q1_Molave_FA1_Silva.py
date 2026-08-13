@@ -9,6 +9,10 @@ this part of the code takes the coordinates of the two points into variables
 x1,y1,x2,y2 for it to be solved
 """
 distance = sqrt(pow(x1-x2, 2)+pow(y1-y2, 2))
+"""
+this does the math to calculate the distance between the 2 points
+given by the user
+"""
 print ("the distance between", x1,y1, "and",x2,y2, "is",Distance )
 #this finally prints the distance and also telling the user what numbers he/she gave the code
 
